@@ -22,11 +22,11 @@ Everything in < > needs to be replaced with your own input/output
 
 **Convert a DER file (.crt .cer .der) to PEM**
 
-    openssl x509 -inform der -in <cert.der> -out <cert.pem>
+    openssl x509 -outform PEM -in <cert.der> -out <cert.pem>
 
 **Convert a PEM file to DER**
 
-    openssl x509 -outform der -in <cert.pem> -out <cert.der>
+    openssl x509 -outform DER -in <cert.pem> -out <cert.der>
 
 **Convert a PKCS#12 file (.pfx .p12) containing a private key and certificates to PEM**
 
